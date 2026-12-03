@@ -4,7 +4,7 @@ Developed by: HOMER B. CAMBANGAY — homer.cambangay@deped.gov.ph
 
 ## Publish on GitHub Pages
 1. On github.com click **New repository**. Name it (e.g. `sf2-attendance`), set it to **Public**, click **Create**.
-2. Click **uploading an existing file**, drag in **everything inside this folder** (index.html, sw.js, manifest.webmanifest, .nojekyll, README.md and the `icons` folder), then **Commit changes**.
+2. Click **uploading an existing file**, drag in **everything inside this folder** (index.html, sw.js, manifest.json, .nojekyll, README.md and the `icons` folder), then **Commit changes**.
 3. Go to **Settings → Pages**. Under *Build and deployment* choose **Deploy from a branch**, branch **main**, folder **/ (root)**, then **Save**.
 4. Wait 1–2 minutes. Your link will be `https://YOUR-USERNAME.github.io/sf2-attendance/`
 

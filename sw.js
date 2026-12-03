@@ -1,7 +1,7 @@
 // Bump VERSION whenever you publish a new index.html so phones pick up the update.
-const VERSION = 'sf2-v1';
+const VERSION = 'sf2-v2';
 const FILES = [
-  './', './index.html', './manifest.webmanifest',
+  './', './index.html', './manifest.json',
   './icons/icon-192.png', './icons/icon-512.png',
   './icons/icon-maskable-512.png', './icons/apple-touch-icon.png', './icons/favicon-32.png'
 ];
